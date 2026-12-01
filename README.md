@@ -283,11 +283,3 @@ python main.py "path/to/report.docx"
 | **Адамович К. В.** | Конвейер и отчёты: сборка шагов (`check_work`, `add_work`), обработка ошибок, вердикт, причины совпадений, текстовый и JSON-отчёт, консольный интерфейс | `pipeline.py`, `verdict.py`, `explain.py`, `log.py`, `main.py` |
 
 ---
-
-## Литература и ссылки
-
-- ГОСТ 7.32-2017. Отчёт о научно-исследовательской работе. Структура и правила оформления.
-- СТП 01-2024. Дипломные проекты (работы). Общие требования. БГУИР.
-- Reimers N., Gurevych I. Sentence-BERT. EMNLP-IJCNLP 2019.
-- Broder A. Z. et al. Syntactic clustering of the Web. 1997 (шинглы).
-- Документация: python-docx, NumPy, sentence-transformers, SQLite.
